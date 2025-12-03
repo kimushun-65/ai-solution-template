@@ -619,20 +619,17 @@ layout: default
 
 </div>
 
-<div class="absolute bottom-4 right-6 text-slate-400 text-sm">15</div>
+<div class="absolute bottom-4 right-6 text-slate-400 text-sm">14</div>
 
 ---
 layout: center
 class: text-center
-background: https://images.unsplash.com/photo-1451187580459-43490279c0fa?w=1920
 ---
 
-<div class="bg-white/90 rounded-full w-80 h-80 flex flex-col items-center justify-center mx-auto shadow-2xl">
+<div class="flex flex-col items-center justify-center">
 
-# Q&A
+<h1 class="text-8xl font-bold text-sky-500 mb-6">Q&A</h1>
 
-<div class="text-slate-600 mt-4">ご清聴ありがとうございました</div>
+<p class="text-2xl text-slate-600">ご清聴ありがとうございました。</p>
 
 </div>
-
-<div class="absolute bottom-4 right-6 text-white text-sm">16</div>
