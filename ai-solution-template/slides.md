@@ -10,6 +10,7 @@ drawings:
   persist: false
 transition: slide-left
 mdc: true
+favicon: favicon.ico
 ---
 
 <div class="h-full flex flex-col justify-center items-center relative">
@@ -129,7 +130,7 @@ AI Solution Template
 
 StarUp のフロント・バック・インフラの基本的な技術が詰まっている
 
-### **Evolutionary**
+### **成長するレポジトリ**
 
 これは完成形ではなく、StarUp のエンジニアの成長とともに、このテンプレートも進化し続ける
 
